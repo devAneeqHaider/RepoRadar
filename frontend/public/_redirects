@@ -1,0 +1,9 @@
+# Serve only known client-side routes. All other paths remain real HTTP 404s.
+/features                    /features.html                    200
+/how-it-works                /how-it-works.html                200
+/code-smell-detector         /code-smell-detector.html         200
+/python-repository-analyzer  /python-repository-analyzer.html  200
+/about                       /about.html                       200
+/contact                     /contact.html                     200
+/repo/*                      /index.html   200
+/job/*                       /index.html   200
